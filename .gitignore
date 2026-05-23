@@ -1,0 +1,10 @@
+demos
+templates
+test
+tests
+.env.example
+.env
+CLAUDE.md
+plan.md
+progress_tilldate.md
+prompt.md
